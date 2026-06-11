@@ -15,7 +15,8 @@ int main(int argc, char* argv[]) {
   }
 
   server = argv[1];
-  num = atoi(argv[2]);
+  num hi hey how are u 
+= atoi(argv[2]);
 
   clnt = clnt_create(server, FACTOR_PROG, FACTOR_VERS, "udp");
   if (clnt == NULL) {
